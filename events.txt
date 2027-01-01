@@ -1,8 +1,4 @@
-2026-12-27
-2026-12-27;12:30;;BASKET;Arka Gdynia – Dąbrowa Górnicza;Polsat Plus Arena Gdynia
-2026-12-31;13:00;01:00;PARTY;Sopot yılbaşı, konser kabuğu;Sopot iskelesi
-2026-12-31;22:00;;PARTY;Gdańsk yılbaşı, Lanberry;Jar Wilanowski, Chełm
-2026-12-31;22:00;;PARTY;Gdańsk yılbaşı, KOMODO;Brzeźno iskelesi
+2027-01-01
 2027-01-02;18:00;;VOLLEY;Trefl Gdańsk – Skra Bełchatów;ERGO ARENA
 2027-01-02;18:30;;CONCERT;Jonathan Dassin;Polsat Plus Arena Gdynia
 2027-01-03;12:30;;BASKET;Trefl Sopot – Anwil Włocławek;ERGO ARENA
@@ -12,9 +8,9 @@
 2027-01-09;;;FAIR;Köpek yarışması;AMBEREXPO
 2027-01-09;19:45;;BASKET;Trefl Sopot – Stal Ostrów Wielkopolski;Hala 100-lecia, Sopot
 2027-01-10;;;FAIR;Köpek yarışması;AMBEREXPO
-2027-01-10;;;VOLLEY;Trefl Gdańsk – LUK Lublin;ERGO ARENA
 2027-01-10;10:00;;FAIR;EzoFest, Dragon Expo, Geo Expo;Polsat Plus Arena Gdynia
-2027-01-16;;;VOLLEY;Trefl Gdańsk – Resovia Rzeszów;ERGO ARENA
+2027-01-10;18:00;;VOLLEY;Trefl Gdańsk – LUK Lublin;ERGO ARENA
+2027-01-16;15:00;;VOLLEY;Trefl Gdańsk – Resovia Rzeszów;ERGO ARENA
 2027-01-17;16:00;;CONCERT;Mała Armia Janosika;ERGO ARENA
 2027-01-17;19:00;;CONCERT;Cinema World 360°;Polsat Plus Arena Gdynia
 2027-01-22;20:00;;CONCERT;Igo;Polsat Plus Arena Gdynia
@@ -24,17 +20,20 @@
 2027-01-30;15:00;;BASKET;Trefl Sopot – GTK Gliwice;Hala 100-lecia, Sopot
 2027-01-30;17:00;;LONG;90s Super Show;ERGO ARENA
 2027-01-31;;;FAIR;Düğün fuarı;AMBEREXPO
+2027-01-31;;;CONCERT;The Rasmus;B90, Gdańsk
 2027-02-03;;;VOLLEY;Trefl Gdańsk – Ślepsk Suwałki;ERGO ARENA
 2027-02-03;19:00;;CONCERT;Legendary Rock Voices;Polsat Plus Arena Gdynia
 2027-02-06;;;CONCERT;The Legend of Rock Symphonic;ERGO ARENA
-2027-02-06;19:45;;BASKET;Trefl Sopot – Górnik Wałbrzych;Hala 100-lecia, Sopot
+2027-02-06;17:30;;BASKET;Trefl Sopot – Górnik Wałbrzych;Hala 100-lecia, Sopot
 2027-02-13;;;FOOTBALL;Lechia Gdańsk – Podbeskidzie;Polsat Plus Arena Gdańsk
 2027-02-13;;;FOOTBALL;Arka Gdynia – Unia Skierniewice;Gdynia stadyumu
 2027-02-13;;;FAIR;Pomorskie Agro Expo;AMBEREXPO
 2027-02-13;15:00;;BASKET;Trefl Sopot – Dąbrowa Górnicza;Hala 100-lecia, Sopot
 2027-02-13;19:00;;LONG;Don't Let Daddy Know;ERGO ARENA
+2027-02-13;20:00;;CONCERT;T.Love;B90, Gdańsk
 2027-02-14;;;FAIR;Pomorskie Agro Expo;AMBEREXPO
 2027-02-15;;;VOLLEY;Trefl Gdańsk – ChKS Chełm;ERGO ARENA
+2027-02-15;;;CONCERT;U.D.O.;Stary Maneż, Gdańsk
 2027-02-19;19:00;;SHOW;Rhythm of the Dance;Polsat Plus Arena Gdynia
 2027-02-20;;;FOOTBALL;Lechia Gdańsk – Ruch Chorzów;Polsat Plus Arena Gdańsk
 2027-02-20;;;FAIR;Yazlık ev fuarı;AMBEREXPO
@@ -43,21 +42,27 @@
 2027-02-26;;;VOLLEY;Trefl Gdańsk – Projekt Warszawa;ERGO ARENA
 2027-02-27;;;FOOTBALL;Arka Gdynia – Miedź Legnica;Gdynia stadyumu
 2027-03-04;;;VOLLEY;Trefl Gdańsk – GKS Katowice;ERGO ARENA
+2027-03-04;;;CONCERT;Joep Beving;Stary Maneż, Gdańsk
 2027-03-06;;;FOOTBALL;Lechia Gdańsk – Polonia Warszawa;Polsat Plus Arena Gdańsk
+2027-03-06;;;CONCERT;Current 93;Stary Maneż, Gdańsk
 2027-03-06;19:00;;SHOW;Musical Metro;ERGO ARENA
+2027-03-06;20:00;;CONCERT;Euforia Dźwięku;B90, Gdańsk
 2027-03-10;20:00;;CONCERT;Bi-2;Polsat Plus Arena Gdynia
 2027-03-11;;;FAIR;AMBERIF;AMBEREXPO
 2027-03-12;;;FAIR;AMBERIF;AMBEREXPO
 2027-03-13;;;FAIR;AMBERIF;AMBEREXPO
 2027-03-13;;;FOOTBALL;Lechia Gdańsk – Termalica Nieciecza;Polsat Plus Arena Gdańsk
+2027-03-13;18:30;;CONCERT;Septic Flesh, Decapitated;B90, Gdańsk
 2027-03-13;19:00;;SHOW;Polska Noc Kabaretowa;ERGO ARENA
 2027-03-14;18:00;;SHOW;Kabaret Neo-Nówka;Polsat Plus Arena Gdynia
 2027-03-17;;;FAIR;Power Connect;AMBEREXPO
 2027-03-18;;;FAIR;Power Connect;AMBEREXPO
 2027-03-18;18:00;;KIDS;Disney On Ice;ERGO ARENA
 2027-03-19;;;FAIR;Power Connect;AMBEREXPO
+2027-03-19;;;CONCERT;Eldo;B90, Gdańsk
 2027-03-19;14:00;;KIDS;Disney On Ice;ERGO ARENA
 2027-03-19;18:00;;KIDS;Disney On Ice;ERGO ARENA
+2027-03-20;;;FOOTBALL;Arka Gdynia – Warta Poznań;Gdynia stadyumu
 2027-03-20;10:00;;KIDS;Disney On Ice;ERGO ARENA
 2027-03-20;14:00;;KIDS;Disney On Ice;ERGO ARENA
 2027-03-20;18:00;;KIDS;Disney On Ice;ERGO ARENA
@@ -68,21 +73,48 @@
 2027-03-26;19:00;;SHOW;Shen Yun;ERGO ARENA
 2027-03-27;13:00;;SHOW;Shen Yun;ERGO ARENA
 2027-03-29;;;BASKET;Trefl Sopot – Legia Warszawa;ERGO ARENA
+2027-04-02;19:00;;CONCERT;Myslovitz;B90, Gdańsk
+2027-04-03;;;FOOTBALL;Arka Gdynia – Pogoń Siedlce;Gdynia stadyumu
+2027-04-06;;;CONCERT;The Pineapple Thief;Stary Maneż, Gdańsk
+2027-04-06;19:30;;CONCERT;Moonspell;B90, Gdańsk
+2027-04-08;;;FAIR;SweetTARGI;AMBEREXPO
+2027-04-09;;;FAIR;SweetTARGI;AMBEREXPO
 2027-04-09;19:30;;CONCERT;Golec uOrkiestra, Symphoethnic;ERGO ARENA
 2027-04-10;;;FOOTBALL;Lechia Gdańsk – Stal Rzeszów;Polsat Plus Arena Gdańsk
+2027-04-10;;;FAIR;SweetTARGI;AMBEREXPO
 2027-04-10;19:00;;CONCERT;Piotr Rubik;ERGO ARENA
+2027-04-14;20:00;;CONCERT;Morcheeba;B90, Gdańsk
+2027-04-15;19:00;;CONCERT;Katatonia;B90, Gdańsk
 2027-04-17;;;FOOTBALL;Arka Gdynia – Lechia Gdańsk;Gdynia stadyumu
+2027-04-17;;;BASKET;Trefl Sopot – Twarde Pierniki Toruń;Hala 100-lecia, Sopot
 2027-04-17;18:00;;CONCERT;Visual Concert 4;Polsat Plus Arena Gdynia
+2027-04-20;;;CONCERT;Dara;Stary Maneż, Gdańsk
 2027-04-24;;;FOOTBALL;Lechia Gdańsk – Puszcza Niepołomice;Polsat Plus Arena Gdańsk
+2027-04-24;;;OTHER;Gdańsk Maratonu;AMBEREXPO
+2027-04-24;18:30;;CONCERT;Tarja Turunen;B90, Gdańsk
+2027-04-25;;;OTHER;Gdańsk Maratonu;AMBEREXPO
+2027-04-25;19:00;;CONCERT;Toy Dolls;B90, Gdańsk
 2027-05-01;12:30;;BASKET;Trefl Sopot – Śląsk Wrocław;ERGO ARENA
+2027-05-06;19:00;;BASKET;Trefl Sopot – Czarni Słupsk;Hala 100-lecia, Sopot
+2027-05-07;;;FAIR;Oto bakım ve boya fuarı;AMBEREXPO
 2027-05-07;20:00;;CONCERT;Pezet i Sokół;ERGO ARENA
 2027-05-08;;;FOOTBALL;Lechia Gdańsk – Polonia Bytom;Polsat Plus Arena Gdańsk
+2027-05-08;;;CONCERT;Lunatic Soul;Stary Maneż, Gdańsk
+2027-05-08;;;FAIR;Oto bakım ve boya fuarı;AMBEREXPO
 2027-05-12;19:30;;CONCERT;André Rieu;ERGO ARENA
 2027-05-15;19:00;;CONCERT;Friendz: Next Level;ERGO ARENA
+2027-05-16;;;CONCERT;SBB;Stary Maneż, Gdańsk
+2027-05-19;20:00;;CONCERT;Sunn O)));B90, Gdańsk
 2027-05-22;;;FOOTBALL;Lechia Gdańsk – ŁKS Łódź;Polsat Plus Arena Gdańsk
+2027-05-22;;;CONCERT;Alfredo Rodriguez ve Richard Bona;Stary Maneż, Gdańsk
 2027-05-29;12:00;;FAIR;Street Show;Polsat Plus Arena Gdańsk
 2027-05-29;20:00;;CONCERT;Daria Zawiałow;ERGO ARENA
 2027-06-07;18:00;;CONCERT;Sting;ERGO ARENA
 2027-06-10;;;LONG;Mystic Festival;Polsat Plus Arena Gdańsk
 2027-06-11;;;LONG;Mystic Festival;Polsat Plus Arena Gdańsk
 2027-06-12;;;LONG;Mystic Festival;Polsat Plus Arena Gdańsk
+2027-06-13;20:00;;CONCERT;Hurts;Opera Leśna, Sopot
+2027-06-30;;;LONG;Open'er Festival;Gdynia-Kosakowo havaalanı
+2027-07-01;;;LONG;Open'er Festival;Gdynia-Kosakowo havaalanı
+2027-07-02;;;LONG;Open'er Festival;Gdynia-Kosakowo havaalanı
+2027-07-03;;;LONG;Open'er Festival;Gdynia-Kosakowo havaalanı
